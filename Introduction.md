@@ -11,7 +11,7 @@
 
 | Role | Member | ID |
 |------|--------|----|
-| Project Lead | Vinayak Maharaj 816036176 | 
+| Project Lead | Vinayak Maharaj | 816036176 | 
 | Testing Developer | Matthew Singh | 816035076 |
 | Developer | Jonathan La Borde | 816041435 |
 
