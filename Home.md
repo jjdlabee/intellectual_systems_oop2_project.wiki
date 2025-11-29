@@ -7,7 +7,7 @@ Welcome to the **Intellectual Systems Game** wiki! This documentation covers the
 - **[Introduction](./Introduction)** – Team information and project scope
 - **[Design](./Design)** – Design patterns, architecture, and SOLID principles application
 - **[Implementation](./Implementation)** – Setup instructions and file format details
-- **[Class Diagram](./UML Class Diagram)** – Class Diagram
+- **[Class Diagram](./UML-Class-Diagram)** – Class Diagram
 - **[Test Summary](./Test-Summary)** – Test suite, execution, and results
 - **[Videos](./Videos)** – Demo and Reflection videos
 
