@@ -41,6 +41,8 @@ The test suite is organized into 7 categories:
 | Logging Tests | 5 | Event logging and CSV export |
 | Integration Tests | 3 | Cross-component interactions |
 
+<img width="1554" height="780" alt="image" src="https://github.com/user-attachments/assets/f18b7836-bf90-4f89-87b1-f4a20565f946" />
+
 ---
 
 ## Test Details
